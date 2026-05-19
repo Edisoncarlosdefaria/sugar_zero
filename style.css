@@ -141,12 +141,14 @@ button:hover{
   background:#1a1a1a;
   border-radius:20px;
   overflow:hidden;
-
-  transition:0.3s;
+  transition:0.4;
+  border: 2px solid transparent;
 }
 
 .card:hover{
-  transform:translateY(-10px);
+  transform: translateY(-10px) scale(1.03);
+  border:2px solid #00ff88;
+  box-shadow: 0 0 20px #00ff88, 0 0 40px rgba(0,255,136,0.5);
 }
 
 .card img{
@@ -241,4 +243,11 @@ footer span{
 
 .whatsapp:hover{
   transform:scale(1.1);
+}
+header.ativo{
+  background:#000;
+
+  padding:15px 50px;
+
+  box-shadow:0 0 20px rgba(0,0,0,0.5);
 }
